@@ -1,0 +1,4 @@
+/.arena-*.php
+/.arena-*.php.lock
+/.cloudflare-assets/
+/.wrangler/
